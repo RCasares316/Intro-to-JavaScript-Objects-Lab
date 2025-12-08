@@ -186,7 +186,7 @@ for (const gym of game.gyms){
     gym.completed = true;
   }
 }
-console.log(game.gyms)
+// console.log(game.gyms)
 
 /*
 Exercise 13
@@ -214,7 +214,7 @@ Solve Exercise 13 here:
 game.gymStatus = function() {
   const gymTally = {completed: 0, incomplete: 0}
 
-  for(gym of game.gyms){
+  for(const gym of game.gyms){
     if (gym.completed === true){
       gymTally.completed++
     } else {gymTally.incomplete++
@@ -222,3 +222,47 @@ game.gymStatus = function() {
   } 
 console.log(gymTally)
 }
+game.gymStatus()
+
+/*
+Exercise 14
+1. Add a `partyCount` method to `game` that counts the number of Pokémon in your party.
+
+This method should:
+  - Not accept any arguments.
+  - Count the number of Pokemon in the party.
+  - return the found number of Pokemon in the party.
+
+Solve Exercise 14 here:
+*/
+
+game.partyCount = function(){
+return game.party.length
+}
+console.log(game.partyCount)
+game.partyCount()
+
+/*
+Exercise 15
+1. Now, complete gyms with a difficulty below 8. Reflect on how this is similar to or different from the previous gym exercises.
+(change the value of `complete` in the qualifying objects from false to true).
+
+Solve Exercise 15 here:
+*/
+
+for (const gym of game.gyms){
+  if(gym.difficulty < 8){
+    gym.completed = true;
+  }
+}
+// console.log(game.gyms)
+
+/*
+Exercise 16
+1. Log the entire `game` object to the console. Take a moment to review the changes you've made throughout the exercises.
+
+
+Solve Exercise 16 here:
+*/
+
+console.log(game)
