@@ -21,7 +21,7 @@ const game = {
 
 // console.dir(pokemon, { maxArrayLength: null })
 
-// console.log(game)
+console.log(game)
 
 //=========================================================================================================
 
@@ -49,7 +49,7 @@ const starter = pokemon[0];
 
 game.party.push(starter);
 
-// console.log(game.party)
+console.log(game.party)
 
 /*
 Exercise 5
@@ -62,7 +62,7 @@ Solve Exercise 5 here:
 
 game.party.push(pokemon[149], pokemon[93], pokemon[148]);
 
-//  console.log(game.party)
+ console.log(game.party)
 
 /*
 Exercise 6
@@ -78,7 +78,7 @@ for (const gym of game.gyms) {
     gym.completed = true;
   }
 }
-// console.log(game.gyms)
+console.log(game.gyms)
 
 /*
 Exercise 7
@@ -100,7 +100,7 @@ Solve Exercise 7 here:
 // game.party[0] = pokemon[1]
 // console.log(game.party)
 game.party.splice(0, 1, pokemon[1]);
-// console.log(game.party)
+console.log(game.party)
 /*
 Exercise 8
 1. Print the name of each Pokémon in your party.
@@ -123,7 +123,7 @@ Solve Exercise 9 here:
 */
 for (const pokemonOb of pokemon) {
   if (pokemonOb.starter === true) {
-    // console.log(pokemonOb.name)
+    console.log(pokemonOb.name)
   }
 }
 
@@ -150,7 +150,7 @@ game.catchPokemon = function (pokemonObj) {
   game.party.push(pokemonObj);
 };
 game.catchPokemon(pokemon[130]);
-// console.log(game.party);
+console.log(game.party);
 
 /*
 Exercise 11
@@ -171,7 +171,7 @@ game.catchPokemon = function (pokemonObj) {
 };
 game.catchPokemon(pokemon[124])
 // game.items[1];
-// console.log(game)
+console.log(game)
 
 /*
 Exercise 12
@@ -186,7 +186,7 @@ for (const gym of game.gyms){
     gym.completed = true;
   }
 }
-// console.log(game.gyms)
+console.log(game.gyms)
 
 /*
 Exercise 13
@@ -236,11 +236,10 @@ This method should:
 Solve Exercise 14 here:
 */
 
-game.partyCount = function(){
-return game.party.length
+game.partyCount = function () {
+return this.party.length;
 }
-console.log(game.partyCount)
-game.partyCount()
+console.log(game.partyCount())
 
 /*
 Exercise 15
@@ -255,7 +254,7 @@ for (const gym of game.gyms){
     gym.completed = true;
   }
 }
-// console.log(game.gyms)
+console.log(game.gyms)
 
 /*
 Exercise 16
